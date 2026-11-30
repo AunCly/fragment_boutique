@@ -194,6 +194,10 @@
                         <button type="button" class="px-2.5 py-1 border-l border-border" data-action="redo" title="Rétablir (Ctrl/Cmd + Maj + Z)">↷</button>
                     </div>
                     <span class="h-5 w-px bg-border"></span>
+                    <div class="flex border border-border overflow-hidden bg-card font-sans-soft text-xs" title="Vue de l'éditeur (W pour basculer)">
+                        <button type="button" data-editor-view="flat" data-active="true" class="px-3 py-1 data-[active=true]:bg-foreground data-[active=true]:text-background">Couleurs</button>
+                        <button type="button" data-editor-view="wood" class="px-3 py-1 border-l border-border data-[active=true]:bg-foreground data-[active=true]:text-background">Bois <kbd class="opacity-60">W</kbd></button>
+                    </div>
                     <label class="flex items-center gap-1.5 font-sans-soft text-xs">
                         <input type="checkbox" data-ref="show-grid" class="rounded border-border" checked> Grille
                     </label>

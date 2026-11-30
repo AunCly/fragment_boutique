@@ -158,6 +158,9 @@ class FragmentTool {
         this.action('undo').addEventListener('click', () => this.editor.undo());
         this.action('redo').addEventListener('click', () => this.editor.redo());
         this.action('clear-edits').addEventListener('click', () => this.editor.clearEdits());
+        this.root.querySelectorAll('[data-editor-view]').forEach((button) => {
+            button.addEventListener('click', () => this.selectEditorView(button.dataset.editorView));
+        });
         this.ref('show-grid').addEventListener('change', (event) => {
             this.editor.showGrid = event.target.checked;
             this.editor.render();
@@ -220,6 +223,7 @@ class FragmentTool {
         this.ref('background').replaceChildren(...options(this.palette.defaultBackgroundId));
         this.ref('motif-essence').replaceChildren(...options(this.palette.defaultMotifId));
 
+        this.editor.setTextures(this.palette.textures);
         this.editor.setEssences(this.essences);
         this.renderEditorPalette();
         this.selectEssence(this.palette.essences[0].id);
@@ -938,6 +942,13 @@ class FragmentTool {
         });
     }
 
+    selectEditorView(view) {
+        this.editor.setView(view);
+        this.root.querySelectorAll('[data-editor-view]').forEach((button) => {
+            button.dataset.active = String(button.dataset.editorView === view);
+        });
+    }
+
     showHover(cell) {
         const info = this.ref('hover-info');
         if (!cell) {
@@ -971,6 +982,8 @@ class FragmentTool {
             this.selectTool('fill');
         } else if (!mod && key === 'i') {
             this.selectTool('picker');
+        } else if (!mod && key === 'w') {
+            this.selectEditorView(this.editor.view === 'wood' ? 'flat' : 'wood');
         } else if (!mod && /^[0-9]$/.test(key)) {
             const essence = this.palette.essences[(Number(key) + 9) % 10];
             if (essence) {

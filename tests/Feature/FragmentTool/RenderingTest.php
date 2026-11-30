@@ -181,6 +181,19 @@ class RenderingTest extends TestCase
         $this->assertTrue($renderer->hasHorizontalGrain(imagecreatefromstring($this->grainPhoto(vertical: false))));
     }
 
+    public function test_textures_give_the_photo_urls_for_the_editor(): void
+    {
+        $palette = $this->createToolPalette();
+        [$withPhoto, $missingFile] = $palette->woodTextures->take(2)->values()->all();
+        Storage::disk('public')->put('wood_textures/sycomore.jpg', $this->grainPhoto(vertical: true));
+        $withPhoto->update(['texture_path' => 'wood_textures/sycomore.jpg']);
+        $missingFile->update(['texture_path' => 'wood_textures/missing.jpg']);
+
+        $textures = (new WoodRenderer)->textures($this->toolPalette($palette->fresh('woodTextures')));
+
+        $this->assertSame([['id' => $withPhoto->id, 'url' => Storage::disk('public')->url('wood_textures/sycomore.jpg')]], $textures);
+    }
+
     public function test_missing_photo_file_is_rendered_flat(): void
     {
         $palette = $this->createToolPalette();

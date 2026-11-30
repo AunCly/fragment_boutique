@@ -59,19 +59,36 @@ export function floodArea(grid, row, col) {
 export const markerEvery = (cols, rows) => (Math.max(cols, rows) <= 16 ? 4 : 8);
 
 /**
- * Draws a grid in flat colours on a canvas.
+ * Draws a grid in flat colours on a canvas. With `tile` (id, row, col) => canvas|null, cells
+ * are drawn with that wood piece (flat when null) and separated by joints.
  */
-export function drawGrid(canvas, grid, essences, cellPx, { lines = false, markers = false } = {}) {
+export function drawGrid(canvas, grid, essences, cellPx, { lines = false, markers = false, tile = null } = {}) {
     const rows = grid.length;
     const cols = grid[0].length;
     canvas.width = cols * cellPx;
     canvas.height = rows * cellPx;
     const ctx = canvas.getContext('2d');
+    ctx.imageSmoothingQuality = 'high';
 
     for (let r = 0; r < rows; r++) {
         for (let c = 0; c < cols; c++) {
-            ctx.fillStyle = essences.get(grid[r][c])?.hex ?? '#ff00ff';
-            ctx.fillRect(c * cellPx, r * cellPx, cellPx, cellPx);
+            const piece = tile?.(grid[r][c], r, c);
+            if (piece) {
+                ctx.drawImage(piece, c * cellPx, r * cellPx, cellPx, cellPx);
+            } else {
+                ctx.fillStyle = essences.get(grid[r][c])?.hex ?? '#ff00ff';
+                ctx.fillRect(c * cellPx, r * cellPx, cellPx, cellPx);
+            }
+        }
+    }
+
+    if (tile) {
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.33)';
+        for (let c = 1; c <= cols; c++) {
+            ctx.fillRect(c * cellPx - 1, 0, 1, rows * cellPx);
+        }
+        for (let r = 1; r <= rows; r++) {
+            ctx.fillRect(0, r * cellPx - 1, cols * cellPx, 1);
         }
     }
 

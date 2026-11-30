@@ -1,4 +1,5 @@
 import { drawGrid, floodArea, withEdits } from './grid.js';
+import { WoodTiles } from './wood.js';
 
 const HISTORY_LIMIT = 200;
 
@@ -23,6 +24,8 @@ export class PixelEditor {
         this.highlight = null;
         this.stroke = null;
         this.cellPx = 16;
+        this.view = 'flat';
+        this.wood = new WoodTiles(() => this.view === 'wood' && this.render());
 
         canvas.addEventListener('pointerdown', (event) => this.pointerDown(event));
         canvas.addEventListener('pointermove', (event) => this.pointerMove(event));
@@ -33,6 +36,23 @@ export class PixelEditor {
 
     setEssences(essences) {
         this.essences = essences;
+        this.render();
+    }
+
+    /** Photos of the palette essences [{id, url}], for the wood view. */
+    setTextures(textures) {
+        this.wood.setTextures(textures);
+        if (this.view === 'wood') {
+            this.wood.load();
+        }
+    }
+
+    /** 'flat' (hex colours) or 'wood' (photos of the essences). */
+    setView(view) {
+        this.view = view;
+        if (view === 'wood') {
+            this.wood.load();
+        }
         this.render();
     }
 
@@ -148,7 +168,11 @@ export class PixelEditor {
         const available = this.canvas.parentElement.clientWidth || 640;
         this.cellPx = Math.max(6, Math.min(28, Math.floor(available / cols), Math.floor(640 / rows)));
 
-        const ctx = drawGrid(this.canvas, grid, this.essences, this.cellPx, { lines: this.showGrid, markers: this.showGrid });
+        const ctx = drawGrid(this.canvas, grid, this.essences, this.cellPx, {
+            lines: this.showGrid,
+            markers: this.showGrid,
+            tile: this.view === 'wood' ? (id, row, col) => this.wood.tile(id, row, col) : null,
+        });
 
         if (this.highlight) {
             ctx.strokeStyle = '#e11d48';

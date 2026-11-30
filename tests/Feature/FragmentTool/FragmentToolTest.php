@@ -380,6 +380,28 @@ class FragmentToolTest extends TestCase
         $this->assertSame(['chat_16x16/chat_16x16.png', 'chat_16x16/chat_16x16_bois.png', 'chat_16x16/chat_16x16_plan.png'], $names);
     }
 
+    public function test_archive_caps_long_names_to_keep_windows_paths_short(): void
+    {
+        $response = $this->postTool('admin.tool.archive', [
+            'format_id' => $this->format->id,
+            'palette_id' => $this->palette->id,
+            'grid' => json_encode($this->subjectGrid()),
+            'name' => str_repeat('Un très long nom de fragment ', 4),
+        ]);
+
+        $response->assertOk();
+        $base = 'un_tres_long_nom_de_fragment_un_tres_lon_16x16';
+        $this->assertStringContainsString('filename="'.$base.'.zip"', $response->headers->get('Content-Disposition'));
+
+        $path = tempnam(sys_get_temp_dir(), 'zip_test');
+        file_put_contents($path, $response->getContent());
+        $zip = new ZipArchive;
+        $this->assertTrue($zip->open($path));
+        $this->assertSame("{$base}/{$base}_plan.png", $zip->getNameIndex(2));
+        $zip->close();
+        unlink($path);
+    }
+
     public function test_archive_requires_a_valid_grid(): void
     {
         $this->post(route('admin.tool.archive'))->assertRedirect(route('admin.login'));

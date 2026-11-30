@@ -73,6 +73,19 @@ class WoodRenderer
         ));
     }
 
+    /**
+     * Photo urls of the palette essences, for the wood view of the editor.
+     *
+     * @return list<array{id: int, url: string}>
+     */
+    public function textures(ToolPalette $palette): array
+    {
+        return array_values(array_map(
+            fn (Essence $essence) => ['id' => $essence->id, 'url' => Storage::disk('public')->url($essence->texturePath)],
+            array_filter($palette->all(), fn (Essence $essence) => $this->texture($essence) !== null),
+        ));
+    }
+
     private function drawPiece(GdImage $image, GdImage $texture, int $x, int $y, int $cell, Randomizer $random): void
     {
         $width = imagesx($texture);

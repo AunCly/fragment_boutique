@@ -39,6 +39,8 @@ class FragmentToolController extends Controller
     /** @var array<string, string> */
     private const SHAPES = ['square' => 'Carré', 'landscape' => 'Paysage', 'portrait' => 'Portrait'];
 
+    private const RENDER_NAME_MAX_LENGTH = 40;
+
     public function __construct(
         private readonly ConversionPipeline $conversion,
         private readonly AiPipeline $ai,
@@ -105,6 +107,7 @@ class FragmentToolController extends Controller
                     'haloId' => $toolPalette->haloId(),
                     'defaultMotifId' => $toolPalette->defaultMotifId(),
                     'texturedIds' => $wood->essencesWithTexture($toolPalette),
+                    'textures' => $wood->textures($toolPalette),
                 ];
             })
             ->values();
@@ -459,9 +462,14 @@ class FragmentToolController extends Controller
         };
     }
 
+    /**
+     * The name is capped: it is repeated in the archive's folder and in each file, and Windows
+     * refuses to extract a ZIP whose paths exceed 260 characters.
+     */
     private function renderBase(ToolRequest $request, Grid $grid): string
     {
-        $name = Str::slug($request->input('name') ?: 'fragment', '_') ?: 'fragment';
+        $slug = Str::slug($request->input('name') ?: 'fragment', '_');
+        $name = rtrim(Str::substr($slug, 0, self::RENDER_NAME_MAX_LENGTH), '_') ?: 'fragment';
 
         return "{$name}_{$grid->cols}x{$grid->rows}";
     }
