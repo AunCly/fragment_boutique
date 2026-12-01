@@ -107,13 +107,16 @@
 
             <div class="mt-6 space-y-4">
                 <p class="font-sans-soft text-background/80 leading-relaxed">
-                    Après une reconversion, d'un emploi de bureau dans l'univers des jeux vidéo vers le métier d'ébéniste, j'ai lancé Fragment en 2026. 
-                    L'idée est partie d'un constat simple : le travail du bois est passionnant mais la marqueterie, c'est à dire l'utilisation de feuilles de placage en bois pour créer des motifs appliqués sur des meubles depuis des siècles ou pour créer des oeuvres à part entière, est un art qui n'est pas toujours accesssible. 
-                    J'ai également constaté que beaucoup de loirsirs créatifs sont aujourd'hui basés sur des matériaux plastiques ou à usage unique. J'espère offrir une alternative plus durable, à partir d'une matière naturelle.  
+                   Après plusieurs années dans l'univers du jeu vidéo, derrière un bureau, j'ai choisi de me reconvertir dans un métier plus proche de la matière : l'ébénisterie. 
+                   C'est en découvrant le travail du bois que je me suis intéressé à la marqueterie, une technique qui consiste à assembler de fines feuilles de bois pour créer des motifs et des compositions décoratives.
+                    J'ai rapidement eu envie de rendre cette pratique plus accessible. La marqueterie demande généralement du savoir-faire, des outils et un espace de travail adapté. 
+                    Je souhaitais aussi proposer une autre approche des loisirs créatifs, en privilégiant une matière naturelle et durable plutôt que les matériaux plastiques souvent utilisés.
+                    <br /><br />
+                    C'est ainsi qu'est né Fragment, en 2026.
                 </p>
                 <p class="font-sans-soft text-background/80 leading-relaxed">
-                    Fragment vous permet donc de créer un vrai objet décoratif en bois, sans avoir besoin de savoir-faire, d'outils spécifiques ou d'atelier. 
-                    Vous choisissez un motif, on prépare tout, vous l'assemblez chez vous en jouant avec les essences et les textures du bois. Le résultat est unique.
+                   Le principe est simple : vous choisissez un motif, je prépare tout le nécessaire et vous assemblez les fragments de bois chez vous, un à un. Pas besoin d'expérience, d'outils spécifiques ou d'atelier.
+                    Au fil de l'assemblage, les nuances et les textures du bois donnent vie à une composition unique. Vous obtenez un véritable objet décoratif en bois, que vous aurez plaisir à assembler et à exposer.
                 </p>
             </div>
 
