@@ -15,7 +15,7 @@
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Les tableaux Fragment, une fois assemblés et accrochés par leurs propriétaires.
+            Une galerie photo de vos créations, à partir de la collection ou de modèles personnalisés, exposées chez vous.
         </p>
     </section>
 
@@ -44,7 +44,7 @@
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Un tableau en bois, assemblé par vous, fait pour rester chez vous longtemps.
+            Commandez votre Fragment et profitez d'un nouveau moment de loisir créatif.
         </p>
 
         <div class="flex items-center justify-center gap-8 mt-8">
