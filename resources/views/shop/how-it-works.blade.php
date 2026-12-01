@@ -13,7 +13,9 @@
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Fragment tient en quelques étapes simples. Découvrez chaque étape en détail ci-dessous.
+            Fragment tient en quelques étapes simples. 
+            <br />
+            Découvrez chaque étape en détail ci-dessous.
         </p>
     </section>
 <!--
