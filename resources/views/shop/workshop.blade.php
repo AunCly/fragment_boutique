@@ -75,8 +75,11 @@
 
                     <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
                         Le placage de bois est travaillé puis assemblé avec son support adhésif avant d'être découpé au laser, par essence, pour vous proposez des plaquettes de 25 à 100 pièces. 
+                        <br /> 
                         Le support est également gravé pour chaque modèle : une grille avec des numéros correspondant aux différentes couleurs/essences de bois. 
+                        <br />
                         En parallèle, nos cadres sont fabriqués sur mesure pour chaque taille de Fragment disponible.
+                        <br />
                         Le kit est ensuite assemblé sur place et envoyé, avec son plan de montage et sa notice.
                     </p>
 
