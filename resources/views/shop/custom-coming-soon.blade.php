@@ -5,7 +5,7 @@
 @section('content')
     <section class="max-w-2xl mx-auto px-4 py-16 md:py-16 text-center">
         <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">
-            Sur-mesure · Bientôt disponible
+            Personnalisation · Bientôt disponible
         </p>
 
         <h2 class="font-serif font-normal text-5xl md:text-6xl leading-snug text-foreground mt-4">
@@ -13,7 +13,9 @@
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Le créateur Fragment vous permettra de transformer votre propre image (une photo, un dessin, un portrait) en tableau de bois à assembler. Nous travaillons dur pour vous le proposer très bientôt.
+            L'outil créateur Fragment vous permettra de transformer votre propre image (une photo, un dessin, un portrait) pour créer un kit. 
+            <br />
+            Il est en cours de développement, pour vous le proposer bientôt.
         </p>
     </section>
 
@@ -37,7 +39,7 @@
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Au lieu de choisir un motif de la collection, vous partez de l'image de votre choix. Le créateur la traduit en pièces de bois, teinte par teinte, et vous montre l'aperçu de votre tableau avant de commander.
+                    Au lieu de choisir un motif de la collection, vous partez de l'image de votre choix. L'outil créateur la transforme en grille, associe une essence à chaque couleur et vous permet de faire des modifications manuelles. Vous obtenez un aperçu de votre Fragment avant de commander.
                 </p>
 
                 <p class="font-sans-soft text-foreground/80 mt-4 leading-relaxed">
@@ -52,13 +54,13 @@
             <div class="border-t border-[#dbd3c6] pt-8">
                 <span class="font-serif text-4xl text-primary">01</span>
                 <h3 class="font-serif text-2xl text-foreground mt-4">Importez votre image</h3>
-                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Une photo de famille, un paysage, un dessin d'enfant : choisissez l'image que vous voulez voir prendre vie en bois.</p>
+                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Une photo de famille, un animal, un paysage, un dessin d'enfant : choisissez l'image que vous voulez transformer.</p>
             </div>
 
             <div class="border-t border-[#dbd3c6] pt-8">
                 <span class="font-serif text-4xl text-primary">02</span>
-                <h3 class="font-serif text-2xl text-foreground mt-4">Ajustez votre tableau</h3>
-                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Choisissez le format et le cadrage, puis laissez le créateur associer chaque zone de l'image à une essence et une teinte de bois.</p>
+                <h3 class="font-serif text-2xl text-foreground mt-4">Ajustez votre création</h3>
+                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Choisissez le format, le cadrage, le niveau de détail puis laissez le créateur associer chaque couleur de l'image à une essence de bois. Retouchez certaines zones et changer d'essences si vous le souhaitez.</p>
             </div>
 
             <div class="border-t border-[#dbd3c6] pt-8">
@@ -76,19 +78,20 @@
             </p>
 
             <h2 class="font-serif font-normal text-5xl leading-none text-foreground mt-4">
-                Le sur-mesure arrive bientôt.
+                Personnalisation sur demande.
             </h2>
 
             <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                Nous peaufinons chaque détail du créateur à l'atelier. En attendant son lancement, découvrez les motifs de la collection, déjà prêts à être assemblés.
+                En attendant le lancement du créateur, n'hésitez pas à nous contacter pour tout projet personnalisé. Précisez vos attentes (format, nombre de pièces, ...) et nous reviendrons vers vous avec une proposition de Fragment. 
+                Découvrez également les modèles de la collection, déjà prêts à être assemblés.
             </p>
 
             <div class="flex items-center justify-center gap-8 mt-8">
                 <a
-                    href="{{ route('shop.products') }}"
+                    href="{{ route('shop.contact.send') }}"
                     class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-background font-sans-soft text-sm uppercase hover:opacity-90 transition"
                 >
-                    Découvrir la collection
+                    Nous contacter
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M5 12h14"/>
                         <path d="m13 6 6 6-6 6"/>
@@ -96,10 +99,10 @@
                 </a>
 
                 <a
-                    href="{{ route('shop.how-it-works') }}"
+                    href="{{ route('shop.products') }}"
                     class="relative inline-flex items-center gap-1 font-sans-soft text-sm text-foreground after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:duration-500 hover:after:scale-x-100"
                 >
-                    Comment ça marche
+                    Découvrir la collection
                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M5 12h14"/>
                         <path d="m13 6 6 6-6 6"/>
