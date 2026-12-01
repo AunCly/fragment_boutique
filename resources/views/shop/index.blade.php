@@ -229,7 +229,7 @@
                     </p>
 
                     <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
-                        Un kit de marqueterie en bois, fabriqué artisanalement.
+                        Un kit de marqueterie fabriqué artisanalement.
                     </h2>
 
                     <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
