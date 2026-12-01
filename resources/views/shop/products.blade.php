@@ -13,7 +13,7 @@
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Chaque tableau est livré en kit : toutes les pièces de bois prédécoupées et adhésives, le support numéroté, le plan de montage, le cadre. 
+            Chaque Fragment est livré en kit : toutes les pièces de bois prédécoupées et adhésives, le support numéroté, le plan de montage, le cadre. 
             <br />
             Vous l'assemblez chez vous.
         </p>
