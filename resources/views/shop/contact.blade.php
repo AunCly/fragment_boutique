@@ -13,7 +13,7 @@
         </p>
 
         <h2 class="font-serif font-normal text-5xl md:text-6xl leading-snug text-foreground mt-4">
-            Écrivez-nous,
+            Écrivez-nous
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
