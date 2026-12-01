@@ -9,14 +9,14 @@
         </p>
 
         <h2 class="font-serif font-normal text-5xl md:text-6xl leading-snug text-foreground mt-4">
-            Choisir, recevoir, assembler, accrocher.
+            Assembler, révéler, exposer.
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Fragment tient en quatre étapes simples. Regardez la vidéo pour voir comment ça se passe, puis découvrez chaque étape en détail plus bas.
+            Fragment tient en quelques étapes simples. Découvrez chaque étape en détail ci-dessous.
         </p>
     </section>
-
+<!--
     <section class="max-w-3xl mx-auto px-4 pb-16 md:pb-24 text-center">
         <div class="aspect-video rounded-lg overflow-hidden">
             <iframe
@@ -32,31 +32,31 @@
             Fragment expliqué en une minute
         </p>
     </section>
-
+-->
     <section class="max-w-6xl mx-auto px-4 pb-16 md:pb-24">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-12">
             <div class="border-t border-[#dbd3c6] pt-8">
                 <span class="font-serif text-4xl text-primary">01</span>
-                <h3 class="font-serif text-2xl text-foreground mt-4">Choisissez votre tableau</h3>
-                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Parcourez la collection et sélectionnez le motif et le format qui vous plaisent. Ou envoyez votre propre image pour un tableau sur-mesure.</p>
+                <h3 class="font-serif text-2xl text-foreground mt-4">Choisissez votre modèle</h3>
+                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Parcourez la collection et sélectionnez le motif et le format qui vous plaisent. Ou utilisez votre propre image pour un Fragment personnalisé.</p>
             </div>
 
             <div class="border-t border-[#dbd3c6] pt-8">
                 <span class="font-serif text-4xl text-primary">02</span>
                 <h3 class="font-serif text-2xl text-foreground mt-4">Recevez le kit chez vous</h3>
-                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Le colis contient tout ce dont vous avez besoin : le cadre en bois massif, toutes les pièces de bois triées par teinte, une pince en bois et le plan de montage illustré.</p>
+                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Le colis contient tout ce dont vous avez besoin : toutes les pièces de bois prédécoupées et adhésives triées par couleurs, la grille de support numérotée, le plan de montage illustré, le cadre.</p>
             </div>
 
             <div class="border-t border-[#dbd3c6] pt-8">
                 <span class="font-serif text-4xl text-primary">03</span>
-                <h3 class="font-serif text-2xl text-foreground mt-4">Assemblez à votre rythme</h3>
-                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Placez chaque pièce sur le cadre en suivant le plan. Comptez une à trois soirées. Aucun outil, aucune compétence, aucune colle apparente.</p>
+                <h3 class="font-serif text-2xl text-foreground mt-4">Assemblez-le votre rythme</h3>
+                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Décollez puis placez chaque pièce de bois adhésive sur la grille en suivant la numérotation. Directement à la main ou avec une pince selon votre préférence. Comptez une à plusieurs soirées selon le modèle choisi. Aucun outil, aucune compétence, aucune colle apparente.</p>
             </div>
 
             <div class="border-t border-[#dbd3c6] pt-8">
                 <span class="font-serif text-4xl text-primary">04</span>
-                <h3 class="font-serif text-2xl text-foreground mt-4">Accrochez chez vous</h3>
-                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Votre tableau est prêt. Vous l'avez fabriqué de vos mains — il devient un objet décoratif unique dans votre intérieur.</p>
+                <h3 class="font-serif text-2xl text-foreground mt-4">Exposez-le chez vous</h3>
+                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Votre Fragment est finalisé. Placez le dans son cadre et accrochez le. Vous l'avez fabriqué de vos mains — il devient un objet décoratif unique.</p>
             </div>
         </div>
     </section>
@@ -121,7 +121,7 @@
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Un tableau en bois, assemblé par vous, fait pour rester chez vous longtemps.
+            Commandez votre Fragment et profitez d'un nouveau moment de loisir créatif.
         </p>
 
         <div class="flex items-center justify-center gap-8 mt-8">
