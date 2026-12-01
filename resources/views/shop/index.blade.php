@@ -130,7 +130,9 @@
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                   Au lieu de choisir un motif existant de la collection, vous utilisez votre propre image (une photo, un dessin, une création) et nous la transformons en Fragment. Vous voyez l'aperçu avant de commander.
+                   Au lieu de choisir un motif existant de la collection, vous utilisez votre propre image (une photo, un dessin, une création) et nous la transformons en Fragment.
+                    <br /> 
+                    Vous voyez l'aperçu avant de commander.
                 </p>
 
                 <a
@@ -227,11 +229,13 @@
                     </p>
 
                     <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
-                        Un kit de marqueterie en bois fabriqué dans notre atelier français.
+                        Un kit de marqueterie en bois, fabriqué artisanalement.
                     </h2>
 
                     <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                        Chaque Fragment est préparé dans notre atelier, en privilégiant des essences françaises ou européennes : chêne, hêtre, noyer, frêne. Le placgae est découpé et assemblé pour vous proposer directement des pièces adhésives faciles à utiliser. Les cadres sont également fabriqués à l'atelier, à partir de bois massif.
+                        Chaque Fragment est préparé dans notre atelier, en Charente, en privilégiant des essences de bois françaises ou européennes : chêne, hêtre, noyer, frêne... Le placage est découpé et assemblé pour vous proposer directement des pièces adhésives faciles à utiliser. 
+                        <br />
+                        Les cadres sont également fabriqués à l'atelier, à partir de bois massif.
                     </p>
 
                     <div class="mt-8">
@@ -315,10 +319,6 @@
         <h2 class="font-serif font-normal text-5xl leading-none text-foreground">
             Prêt à créer le vôtre ?
         </h2>
-
-        <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Un tableau en bois, assemblé par vous, à accrocher chez vous.
-        </p>
 
         <div class="flex items-center justify-center gap-8 mt-8">
             <a
