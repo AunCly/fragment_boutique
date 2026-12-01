@@ -2,12 +2,12 @@
 
 @section('eyebrow', 'CGV')
 @section('heading', 'Conditions générales de vente')
-@section('updated-at', '29 octobre 2026')
+@section('updated-at', '1 décembre 2026')
 
 @section('legal-content')
     <h3>Article 1 — Objet et champ d'application</h3>
     <p>
-        Les présentes conditions générales de vente (CGV) régissent les ventes de kits de tableaux en bois à assembler, de tableaux sur-mesure et d'accessoires réalisées sur le site Fragment par <strong>[Raison sociale]</strong>, [forme juridique] au capital de [montant] €, immatriculée au RCS de [ville] sous le n° [numéro], dont le siège est situé [adresse] (ci-après « Fragment »), auprès de consommateurs (ci-après « le Client »).
+        Les présentes conditions générales de vente (CGV) régissent les ventes de kits de marqueterie en bois à assembler, de tableaux sur-mesure et d'accessoires réalisées sur le site Fragment par <strong>Atelier MC</strong>, entreprise individuelle (EI), immatriculée au RNE n tant qu'entreprise du secteur des métiers et de l'artisanat, sous le n° SIREN 130 685 779 (ci-après « Fragment »), auprès de consommateurs (ci-après « le Client »).
     </p>
     <p>
         Toute commande implique l'acceptation sans réserve des présentes CGV, qui prévalent sur tout autre document. Fragment se réserve le droit de les modifier à tout moment ; les CGV applicables sont celles en vigueur à la date de la commande.
@@ -18,7 +18,7 @@
         Les produits proposés sont décrits avec la plus grande exactitude possible sur leur fiche (dimensions, essences de bois, contenu du kit, temps d'assemblage estimé). Le bois étant un matériau naturel, les veinages, nuances et teintes peuvent varier légèrement par rapport aux photographies, qui ne sont pas contractuelles.
     </p>
     <p>
-        Les kits sont destinés à être assemblés par le Client. Ils contiennent de petites pièces et ne conviennent pas aux enfants de moins de 3 ans sans surveillance d'un adulte.
+        Les kits sont destinés à être assemblés par le Client. Ils contiennent de petites pièces et ne conviennent pas aux enfants de moins de 6 ans sans surveillance d'un adulte.
     </p>
     <p>
         Les tableaux sur-mesure sont réalisés selon les choix du Client (format, motif, essences) à l'aide de l'outil de personnalisation du site.
@@ -50,7 +50,7 @@
         En cas de retard de livraison supérieur à 30 jours par rapport à la date annoncée, le Client peut résoudre le contrat dans les conditions des articles L.216-6 et suivants du Code de la consommation.
     </p>
     <p>
-        Le Client est invité à vérifier l'état du colis à réception et à signaler toute anomalie (colis endommagé, pièce manquante) dans les 48 heures à <a href="mailto:contact@fragment.fr">contact@fragment.fr</a>, photos à l'appui.
+        Le Client est invité à vérifier l'état du colis à réception et à signaler toute anomalie (colis endommagé, pièce manquante) dans les 48 heures à <a href="mailto:contact@fragment.fr">contact@fragment-diy.fr</a>, photos à l'appui.
     </p>
 
     <h3>Article 7 — Droit de rétractation</h3>
@@ -58,7 +58,7 @@
         Conformément à l'article L.221-18 du Code de la consommation, le Client dispose d'un délai de <strong>14 jours</strong> à compter de la réception des produits pour exercer son droit de rétractation, sans avoir à justifier de motif.
     </p>
     <p>
-        Pour l'exercer, le Client notifie sa décision par une déclaration dénuée d'ambiguïté à <a href="mailto:contact@fragment.fr">contact@fragment.fr</a> ou en utilisant le formulaire de rétractation ci-dessous. Les produits doivent être retournés dans les 14 jours suivant cette notification, complets, non assemblés et dans leur emballage d'origine. Les frais de retour sont à la charge du Client.
+        Pour l'exercer, le Client notifie sa décision par une déclaration dénuée d'ambiguïté à <a href="mailto:contact@fragment.fr">contact@fragment-diy.fr</a> ou en utilisant le formulaire de rétractation ci-dessous. Les produits doivent être retournés dans les 14 jours suivant cette notification, complets, non assemblés et dans leur emballage d'origine. Les frais de retour sont à la charge du Client.
     </p>
     <p>
         Fragment rembourse la totalité des sommes versées, y compris les frais de livraison initiaux (sur la base du mode de livraison standard), dans un délai de 14 jours à compter de la réception de la notification, ce remboursement pouvant être différé jusqu'à la récupération des produits.
@@ -69,7 +69,7 @@
 
     <h4>Formulaire de rétractation</h4>
     <p>
-        À l'attention de [Raison sociale], [adresse], <a href="mailto:contact@fragment.fr">contact@fragment.fr</a> :<br>
+        À l'attention d'Atelier MC, <a href="mailto:contact@fragment.fr">contact@fragment.fr</a> :<br>
         Je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous :<br>
         Commandé le [date] / reçu le [date] — Numéro de commande : [numéro]<br>
         Nom du client : [nom] — Adresse : [adresse]<br>
@@ -102,10 +102,10 @@
 
     <h3>Article 11 — Médiation et litiges</h3>
     <p>
-        En cas de difficulté, le Client est invité à contacter en priorité le service client à <a href="mailto:contact@fragment.fr">contact@fragment.fr</a> afin de rechercher une solution amiable.
+        En cas de difficulté, le Client est invité à contacter en priorité le service client à <a href="mailto:contact@fragment-diy.fr">contact@fragment.fr</a> afin de rechercher une solution amiable.
     </p>
     <p>
-        À défaut, conformément aux articles L.611-1 et suivants du Code de la consommation, le Client peut recourir gratuitement au médiateur de la consommation : <strong>[Nom du médiateur]</strong>, [adresse], [site web].
+        À défaut, conformément aux articles L.611-1 et suivants du Code de la consommation, le Client peut recourir gratuitement à un médiateur de la consommation.
     </p>
     <p>
         Les présentes CGV sont soumises au droit français. À défaut d'accord amiable, les tribunaux français sont compétents.
