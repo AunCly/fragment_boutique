@@ -14,7 +14,7 @@
         <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-24 grid grid-cols-1 md:grid-cols-[40%_60%] gap-12 md:gap-16 items-center">
             <div>
                 <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">
-                    Atelier français · Tableaux en bois à assembler
+                    Atelier français · Kit de marqueterie en bois
                 </p>
 
                 <h1 class="font-serif font-normal text-7xl leading-none text-foreground mt-4">
@@ -24,7 +24,7 @@
                 </h1>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Choisissez un tableau dans notre collection. Vous recevez toutes les pièces de bois, prêtes à être assemblées chez vous. Le résultat : un objet décoratif que vous avez fabriqué de vos mains, à afficher chez vous.
+                    Choisissez un modèle dans notre collection. Vous recevez un kit complet à assembler chez vous. Le résultat : un objet décoratif en bois, fabriqué de vos mains, à afficher chez vous.
                 </p>
 
                 <a
@@ -43,7 +43,7 @@
                         href="{{ route('shop.custom') }}"
                         class="inline-block px-8 py-4 border border-transparent hover:border-primary text-foreground font-sans-soft text-sm uppercase tracking-wide transition-colors duration-300"
                     >
-                        Créer votre propre Fragment
+                        Créer votre Fragment personnalisé
                     </a>
                 </div>
             </div>
@@ -70,7 +70,7 @@
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Chaque Fragment est un tableau en bois à assembler. Choisissez un motif, un format, et recevez tout ce qu'il faut pour le monter chez vous.
+                    Chaque Fragment est un tableau en bois à assembler. Choisissez un motif, un format, une option pour le cadre et recevez tout ce qu'il faut pour le réaliser chez vous.
                 </p>
             </div>
 
@@ -122,7 +122,7 @@
 
             <div>
                 <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">
-                    Sur-mesure
+                    Personnalisation
                 </p>
 
                 <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
@@ -130,7 +130,7 @@
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Une variante de la collection : au lieu de choisir un motif existant, vous envoyez votre propre image (une photo, un dessin, un portrait) et nous la transformons en tableau de bois à assembler. Vous voyez l'aperçu avant de commander.
+                   Au lieu de choisir un motif existant de la collection, vous utilisez votre propre image (une photo, un dessin, une création) et nous la transformons en Fragment. Vous voyez l'aperçu avant de commander.
                 </p>
 
                 <a
@@ -164,49 +164,49 @@
                     </p>
 
                     <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
-                        Choisir, recevoir, assembler, accrocher.
+                        Assembler, révéler, exposer
                     </h2>
 
                     <div class="mt-8 border-t border-[#dbd3c6] divide-y divide-[#dbd3c6]">
                         <div class="flex gap-6 py-6">
                             <span class="font-serif text-2xl text-primary">01</span>
                             <div>
-                                <h3 class="font-serif text-lg text-foreground">Choisissez</h3>
-                                <p class="font-sans-soft text-foreground/80 text-sm mt-1 leading-relaxed">Sélectionnez un tableau dans la collection, ou envoyez votre propre image.</p>
+                                <h3 class="font-serif text-lg text-foreground">Choisissez votre Fragment</h3>
+                                <p class="font-sans-soft text-foreground/80 text-sm mt-1 leading-relaxed">Sélectionnez un modèle de la collection ou créer un Fragment personnalisé.</p>
                             </div>
                         </div>
 
                         <div class="flex gap-6 py-6">
                             <span class="font-serif text-2xl text-primary">02</span>
                             <div>
-                                <h3 class="font-serif text-lg text-foreground">Recevez</h3>
-                                <p class="font-sans-soft text-foreground/80 text-sm mt-1 leading-relaxed">Un kit complet arrive chez vous : le cadre, toutes les pièces de bois, la pince et le plan de montage.</p>
+                                <h3 class="font-serif text-lg text-foreground">Recevez votre kit</h3>
+                                <p class="font-sans-soft text-foreground/80 text-sm mt-1 leading-relaxed">Un kit complet arrive chez vous : toutes les pièces de bois prédécoupées et adhésives, le support numéroté, le plan de montage, le cadre.</p>
                             </div>
                         </div>
 
                         <div class="flex gap-6 py-6">
                             <span class="font-serif text-2xl text-primary">03</span>
                             <div>
-                                <h3 class="font-serif text-lg text-foreground">Assemblez</h3>
-                                <p class="font-sans-soft text-foreground/80 text-sm mt-1 leading-relaxed">Placez chaque pièce de bois selon le plan. Aucun outil ni compétence requis.</p>
+                                <h3 class="font-serif text-lg text-foreground">Assemblez-le</h3>
+                                <p class="font-sans-soft text-foreground/80 text-sm mt-1 leading-relaxed">Placez chaque pièce de bois sur la grille du support, directement à la main ou avec une pince. Aucun outil supplémentaire ni compétence requis. Variez le sens des pièces pour révéler la texture du bois. </p>
                             </div>
                         </div>
 
                         <div class="flex gap-6 py-6">
                             <span class="font-serif text-2xl text-primary">04</span>
                             <div>
-                                <h3 class="font-serif text-lg text-foreground">Accrochez</h3>
-                                <p class="font-sans-soft text-foreground/80 text-sm mt-1 leading-relaxed">Votre tableau est prêt à être posé chez vous. Vous l'avez fait vous-même.</p>
+                                <h3 class="font-serif text-lg text-foreground">Exposez votre création</h3>
+                                <p class="font-sans-soft text-foreground/80 text-sm mt-1 leading-relaxed">Votre tableau est prêt à être posé ou accroché chez vous. Vous l'avez fait vous-même. Il devient un élément décoratif unique.</p>
                             </div>
                         </div>
                     </div>
 
                     <div class="mt-8">
                         <a
-                            href="#"
+                            href="{{ route('shop.how-it-works') }}"
                             class="relative inline-flex items-center gap-1 font-sans-soft text-sm text-foreground after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:duration-500 hover:after:scale-x-100"
                         >
-                            Voir toutes les étapes
+                            Plus de détails
                             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M5 12h14"/>
                                 <path d="m13 6 6 6-6 6"/>
@@ -227,19 +227,19 @@
                     </p>
 
                     <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
-                        Du bois français, dessiné et découpé chez nous.
+                        Un kit de marqueterie en bois fabriqué dans notre atelier français.
                     </h2>
 
                     <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                        Chaque Fragment est dessiné, découpé et préparé dans notre atelier, à partir d'essences françaises : chêne, hêtre, noyer, frêne. Nous trions les pièces à la main pour que les couleurs tombent juste.
+                        Chaque Fragment est préparé dans notre atelier, en privilégiant des essences françaises ou européennes : chêne, hêtre, noyer, frêne. Le placgae est découpé et assemblé pour vous proposer directement des pièces adhésives faciles à utiliser. Les cadres sont également fabriqués à l'atelier, à partir de bois massif.
                     </p>
 
                     <div class="mt-8">
                         <a
-                            href="#"
+                            href="{{ route('shop.workshop') }}"
                             class="relative inline-flex items-center gap-1 font-sans-soft text-sm text-foreground after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:duration-500 hover:after:scale-x-100"
                         >
-                            Visiter l'atelier
+                            En savoir plus
                             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M5 12h14"/>
                                 <path d="m13 6 6 6-6 6"/>
@@ -271,7 +271,7 @@
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Voyez comment les Fragments s'installent dans un intérieur, une fois assemblés et accrochés.
+                    Une galerie photo de vos créations, à partir de la collection ou de modèles personnalisés, exposées chez vous.
                 </p>
             </div>
 
@@ -317,7 +317,7 @@
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Un tableau en bois, assemblé par vous, fait pour rester chez vous longtemps.
+            Un tableau en bois, assemblé par vous, à accrocher chez vous.
         </p>
 
         <div class="flex items-center justify-center gap-8 mt-8">
