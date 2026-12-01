@@ -9,11 +9,13 @@
         </p>
 
         <h2 class="font-serif font-normal text-5xl md:text-5xl leading-snug text-foreground mt-8">
-            Choisissez le tableau que vous allez assembler.
+            Choisissez le modèle que vous allez assembler.
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Chaque tableau est livré en kit : toutes les pièces de bois prédécoupées et adhésives, le support numéroté, le plan de montage, le cadre. Vous l'assemblez chez vous.
+            Chaque tableau est livré en kit : toutes les pièces de bois prédécoupées et adhésives, le support numéroté, le plan de montage, le cadre. 
+            <br />
+            Vous l'assemblez chez vous.
         </p>
     </section>
 
