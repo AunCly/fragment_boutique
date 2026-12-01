@@ -48,7 +48,7 @@
             </div>
         </div>
     </section>
-
+<!--
     <section class="max-w-6xl mx-auto px-4 pb-16 md:pb-24">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-12">
             <div class="border-t border-[#dbd3c6] pt-8">
@@ -70,7 +70,7 @@
             </div>
         </div>
     </section>
-
+-->
     <section class="bg-[#f9f5ec] py-16 md:py-24">
         <div class="max-w-2xl mx-auto px-4 text-center">
             <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">
