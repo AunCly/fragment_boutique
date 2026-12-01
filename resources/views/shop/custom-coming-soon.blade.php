@@ -82,7 +82,10 @@
             </h2>
 
             <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                En attendant le lancement du créateur, n'hésitez pas à nous contacter pour tout projet personnalisé. Précisez vos attentes (format, nombre de pièces, ...) et nous reviendrons vers vous avec une proposition de Fragment. 
+                En attendant le lancement du créateur, n'hésitez pas à nous contacter pour tout projet personnalisé. 
+                <br />
+                Précisez vos attentes (format, nombre de pièces, ...) et nous reviendrons vers vous avec une proposition de Fragment. 
+                <br />
                 Découvrez également les modèles de la collection, déjà prêts à être assemblés.
             </p>
 
