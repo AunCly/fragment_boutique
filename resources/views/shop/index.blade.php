@@ -319,7 +319,11 @@
         <h2 class="font-serif font-normal text-5xl leading-none text-foreground">
             Prêt à créer le vôtre ?
         </h2>
-
+        
+        <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
+            Commandez votre Fragment et profitez d'un nouveau moment de loisir créatif.
+        </p>
+        
         <div class="flex items-center justify-center gap-8 mt-8">
             <a
                 href="{{ route('shop.products') }}"
