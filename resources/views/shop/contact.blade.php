@@ -14,12 +14,10 @@
 
         <h2 class="font-serif font-normal text-5xl md:text-6xl leading-snug text-foreground mt-4">
             Écrivez-nous,
-            <br>
-            <span class="italic">on vous répond.</span>
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Une question sur un kit, une commande ou un projet sur-mesure ? Laissez-nous un message, l'atelier vous répond sous 48 heures ouvrées.
+            Une question sur un kit, une commande ou un projet personnalisé ? Laissez-nous un message, on vous répond.
         </p>
     </section>
 
