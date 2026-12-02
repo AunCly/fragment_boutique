@@ -1,4 +1,4 @@
-réa@extends('layouts.shop')
+@extends('layouts.shop')
 
 @section('main-class', 'w-full')
 
