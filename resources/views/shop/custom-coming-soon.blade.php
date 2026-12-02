@@ -1,4 +1,4 @@
-@extends('layouts.shop')
+réa@extends('layouts.shop')
 
 @section('main-class', 'w-full')
 
@@ -35,7 +35,7 @@
                 </p>
 
                 <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
-                    Un tableau unique, pensé par vous.
+                    Une création unique, pensée par vous.
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
