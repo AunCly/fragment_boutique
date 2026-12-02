@@ -16,6 +16,8 @@
             Chaque Fragment est livré en kit : toutes les pièces de bois prédécoupées et adhésives, le support numéroté, le plan de montage, le cadre. 
             <br />
             Vous l'assemblez chez vous.
+            <br />
+            Certains modèles ont été réalisés en collaboration avec des artistes. 
         </p>
     </section>
 
