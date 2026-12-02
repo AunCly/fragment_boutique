@@ -17,6 +17,7 @@
         </p>
     </section>
 
+<!--
     <section class="max-w-6xl mx-auto px-4 pb-16 md:pb-24 text-center">
         <img
             src="{{ Vite::asset('resources/images/atelier-workshop.jpg') }}"
@@ -24,7 +25,7 @@
             class="w-full h-auto rounded-lg"
         >
     </section>
-
+-->
     <section class="max-w-6xl mx-auto px-4 pb-16 md:pb-24">
         <div class="grid grid-cols-1 md:grid-cols-[40%_60%] gap-12 md:gap-16 items-center">
             <div>
