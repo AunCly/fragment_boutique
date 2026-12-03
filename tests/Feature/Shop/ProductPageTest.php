@@ -68,6 +68,27 @@ class ProductPageTest extends TestCase
         $response->assertDontSee('Temps d&#039;assemblage estimé', false);
     }
 
+    public function test_product_page_shows_the_whole_image_and_opens_it_in_a_lightbox(): void
+    {
+        $this->fakeProduct([
+            'images' => ['edges' => [
+                ['node' => ['url' => 'https://cdn.shopify.com/face.jpg', 'altText' => 'De face']],
+                ['node' => ['url' => 'https://cdn.shopify.com/detail.jpg', 'altText' => 'Détail']],
+            ]],
+        ]);
+
+        $response = $this->get(route('shop.product', ['id' => 123]));
+
+        $response->assertOk();
+        $response->assertViewHas('product', fn (array $product) => count($product['images']) === 2);
+        $response->assertSee('class="block mx-auto w-auto h-auto max-w-full max-h-[80vh] rounded-lg"', false);
+        $response->assertSee('@click="openLightbox()"', false);
+        $response->assertSee('aria-label="Agrandir l\'image"', false);
+        $response->assertSee('role="dialog"', false);
+        $response->assertSeeInOrder(['Fermer', 'Image précédente', 'Image suivante']);
+        $response->assertSee(':alt="image.alt" class="w-full h-full object-contain"', false);
+    }
+
     public function test_product_page_returns_404_when_product_is_missing(): void
     {
         Http::fake(['*' => Http::response(['data' => ['product' => null]])]);

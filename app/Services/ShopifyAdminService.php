@@ -42,6 +42,7 @@ class ShopifyAdminService
 
     /**
      * Line items are Shopify variants only, so prices always come from Shopify and never from the client.
+     * Customers can enter a discount code on the draft order's checkout.
      *
      * @param  array<int, array{type: 'variant', variantId: string, quantity: int}>  $items
      *
@@ -52,20 +53,49 @@ class ShopifyAdminService
         $token = $this->getAccessToken();
 
         $lineItems = array_map(fn (array $item): array => [
-            'variant_id' => (int) preg_replace('/.*\//', '', $item['variantId']),
+            'variantId' => 'gid://shopify/ProductVariant/'.(int) preg_replace('/.*\//', '', $item['variantId']),
             'quantity' => $item['quantity'],
         ], $items);
+
+        $mutation = <<<'GRAPHQL'
+        mutation draftOrderCreate($input: DraftOrderInput!) {
+            draftOrderCreate(input: $input) {
+                draftOrder {
+                    invoiceUrl
+                }
+                userErrors {
+                    field
+                    message
+                }
+            }
+        }
+        GRAPHQL;
 
         $response = Http::withHeaders([
             'X-Shopify-Access-Token' => $token,
             'Content-Type' => 'application/json',
-        ])->post("https://{$this->storeDomain}/admin/api/2024-10/draft_orders.json", [
-            'draft_order' => [
-                'line_items' => $lineItems,
-                'use_customer_default_address' => false,
+        ])->post("https://{$this->storeDomain}/admin/api/2024-10/graphql.json", [
+            'query' => $mutation,
+            'variables' => [
+                'input' => [
+                    'lineItems' => $lineItems,
+                    'useCustomerDefaultAddress' => false,
+                    'allowDiscountCodesInCheckout' => true,
+                ],
             ],
         ]);
 
-        return $response->json('draft_order.invoice_url');
+        $invoiceUrl = $response->json('data.draftOrderCreate.draftOrder.invoiceUrl');
+
+        if (! $invoiceUrl) {
+            $errors = collect($response->json('data.draftOrderCreate.userErrors', []))
+                ->pluck('message')
+                ->merge(collect($response->json('errors', []))->pluck('message'))
+                ->join(' ');
+
+            throw new \RuntimeException("Shopify draft order creation failed (HTTP {$response->status()}). {$errors}");
+        }
+
+        return $invoiceUrl;
     }
 }

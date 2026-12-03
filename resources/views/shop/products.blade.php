@@ -50,8 +50,8 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             <template x-for="product in filtered" :key="product.id">
                 <a :href="'{{ url('/collection') }}/' + product.id.split('/').pop()" class="group block">
-                    <div class="w-full aspect-square rounded-lg overflow-hidden" x-show="product.image">
-                        <img :src="product.image" :alt="product.imageAlt" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="w-full aspect-square rounded-lg overflow-hidden bg-muted p-[13%]" x-show="product.image">
+                        <img :src="product.image" :alt="product.imageAlt" class="w-full h-full object-contain drop-shadow-[0_8px_14px_rgb(22_19_20/0.18)] transition-transform duration-500 group-hover:scale-105">
                     </div>
                     <div class="w-full aspect-square bg-muted rounded-lg flex items-center justify-center text-muted-foreground font-sans-soft text-sm" x-show="!product.image">Pas d'image</div>
                     <div class="flex items-start justify-between mt-4">

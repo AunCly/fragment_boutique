@@ -12,9 +12,14 @@ use Tests\TestCase;
 
 class CheckoutTest extends TestCase
 {
-    private const DRAFT_ORDERS_URL = 'https://test-shop.myshopify.com/admin/api/2024-10/draft_orders.json';
+    private const ADMIN_GRAPHQL_URL = 'https://test-shop.myshopify.com/admin/api/2024-10/graphql.json';
 
     private const INVOICE_URL = 'https://test-shop.myshopify.com/invoices/abc';
+
+    /**
+     * @var array<string, mixed>
+     */
+    private array $adminGraphqlResponse;
 
     protected function setUp(): void
     {
@@ -23,8 +28,10 @@ class CheckoutTest extends TestCase
         config(['services.shopify.store_domain' => 'test-shop.myshopify.com']);
         Cache::put('shopify_admin_access_token', 'test-admin-token');
 
+        $this->adminGraphqlResponse = $this->draftOrderCreated();
+
         Http::fake([
-            self::DRAFT_ORDERS_URL => Http::response(['draft_order' => ['invoice_url' => self::INVOICE_URL]]),
+            self::ADMIN_GRAPHQL_URL => fn () => Http::response($this->adminGraphqlResponse),
         ]);
     }
 
@@ -39,10 +46,39 @@ class CheckoutTest extends TestCase
             ->assertJson(['redirect' => self::INVOICE_URL]);
 
         Http::assertSent(function (Request $request): bool {
-            return $request->url() === self::DRAFT_ORDERS_URL
+            return $request->url() === self::ADMIN_GRAPHQL_URL
                 && $request->hasHeader('X-Shopify-Access-Token', 'test-admin-token')
-                && $request['draft_order']['line_items'] === [['variant_id' => 123, 'quantity' => 2]];
+                && str_contains($request['query'], 'draftOrderCreate')
+                && $request['variables']['input']['lineItems'] === [['variantId' => 'gid://shopify/ProductVariant/123', 'quantity' => 2]];
         });
+    }
+
+    public function test_draft_order_checkout_accepts_discount_codes(): void
+    {
+        $this->postJson(route('shop.checkout'), [
+            'items' => [['type' => 'variant', 'variantId' => 'gid://shopify/ProductVariant/123', 'quantity' => 1]],
+        ])->assertOk();
+
+        Http::assertSent(fn (Request $request): bool => $request->url() === self::ADMIN_GRAPHQL_URL
+            && $request['variables']['input']['allowDiscountCodesInCheckout'] === true
+            && $request['variables']['input']['useCustomerDefaultAddress'] === false);
+    }
+
+    public function test_draft_order_user_errors_are_reported(): void
+    {
+        $this->adminGraphqlResponse = ['data' => ['draftOrderCreate' => [
+            'draftOrder' => null,
+            'userErrors' => [['field' => ['lineItems'], 'message' => 'Variant is invalid']],
+        ]]];
+
+        try {
+            app(ShopifyAdminService::class)->createDraftOrder([
+                ['type' => 'variant', 'variantId' => 'gid://shopify/ProductVariant/999', 'quantity' => 1],
+            ]);
+            $this->fail('A RuntimeException was expected.');
+        } catch (RuntimeException $exception) {
+            $this->assertSame('Shopify draft order creation failed (HTTP 200). Variant is invalid', $exception->getMessage());
+        }
     }
 
     public function test_admin_token_exchange_is_never_logged(): void
@@ -51,7 +87,7 @@ class CheckoutTest extends TestCase
         Log::spy();
         Http::fake([
             'https://test-shop.myshopify.com/admin/oauth/access_token' => Http::response(['access_token' => 'secret-admin-token']),
-            self::DRAFT_ORDERS_URL => Http::response(['draft_order' => ['invoice_url' => self::INVOICE_URL]]),
+            self::ADMIN_GRAPHQL_URL => Http::response($this->draftOrderCreated()),
         ]);
 
         $this->postJson(route('shop.checkout'), [
@@ -131,5 +167,16 @@ class CheckoutTest extends TestCase
             ->assertJsonValidationErrors(['items']);
 
         Http::assertNothingSent();
+    }
+
+    /**
+     * @return array{data: array{draftOrderCreate: array{draftOrder: array{invoiceUrl: string}, userErrors: array<int, mixed>}}}
+     */
+    private function draftOrderCreated(): array
+    {
+        return ['data' => ['draftOrderCreate' => [
+            'draftOrder' => ['invoiceUrl' => self::INVOICE_URL],
+            'userErrors' => [],
+        ]]];
     }
 }

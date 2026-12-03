@@ -17,9 +17,15 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-8" x-data="productPage(@js($product))">
             <div>
-                <div class="w-full aspect-square rounded-lg overflow-hidden bg-muted" x-show="mainImage">
-                    <img :src="mainImage" :alt="product.title" class="w-full h-full object-cover">
-                </div>
+                <button
+                    type="button"
+                    @click="openLightbox()"
+                    x-show="mainImage"
+                    class="block w-full cursor-zoom-in"
+                    aria-label="Agrandir l'image"
+                >
+                    <img :src="mainImage" :alt="product.title" class="block mx-auto w-auto h-auto max-w-full max-h-[80vh] rounded-lg">
+                </button>
                 <div class="w-full aspect-square bg-muted rounded-lg flex items-center justify-center text-muted-foreground font-sans-soft text-sm" x-show="!mainImage">Pas d'image</div>
 
                 <div class="grid grid-cols-3 gap-3 mt-3" x-show="product.images.length > 1">
@@ -27,11 +33,65 @@
                         <button
                             type="button"
                             @click="selectImage(image.url)"
-                            class="aspect-square rounded-lg overflow-hidden border-2 transition"
+                            class="aspect-square rounded-lg overflow-hidden border-2 bg-muted p-1.5 transition"
                             :class="mainImage === image.url ? 'border-primary' : 'border-transparent'"
                         >
-                            <img :src="image.url" :alt="image.alt" class="w-full h-full object-cover">
+                            <img :src="image.url" :alt="image.alt" class="w-full h-full object-contain">
                         </button>
+                    </template>
+                </div>
+
+                <div
+                    x-show="isLightboxOpen"
+                    x-cloak
+                    x-transition.opacity
+                    @click.self="closeLightbox()"
+                    @keydown.escape.window="closeLightbox()"
+                    @keydown.arrow-right.window="isLightboxOpen && showAdjacentImage(1)"
+                    @keydown.arrow-left.window="isLightboxOpen && showAdjacentImage(-1)"
+                    class="fixed inset-0 z-[60] bg-foreground/90 flex items-center justify-center p-4 md:p-16"
+                    role="dialog"
+                    aria-modal="true"
+                    :aria-label="product.title"
+                >
+                    <img :src="mainImage" :alt="product.title" class="max-w-full max-h-full w-auto h-auto object-contain">
+
+                    <button
+                        type="button"
+                        x-ref="lightboxClose"
+                        @click="closeLightbox()"
+                        class="absolute top-4 right-4 flex h-11 w-11 items-center justify-center rounded-full text-background hover:bg-background/10 transition"
+                        aria-label="Fermer"
+                    >
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M18 6 6 18"/>
+                            <path d="m6 6 12 12"/>
+                        </svg>
+                    </button>
+
+                    <template x-if="product.images.length > 1">
+                        <div>
+                            <button
+                                type="button"
+                                @click="showAdjacentImage(-1)"
+                                class="absolute left-2 md:left-4 top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full text-background hover:bg-background/10 transition"
+                                aria-label="Image précédente"
+                            >
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="m15 18-6-6 6-6"/>
+                                </svg>
+                            </button>
+                            <button
+                                type="button"
+                                @click="showAdjacentImage(1)"
+                                class="absolute right-2 md:right-4 top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full text-background hover:bg-background/10 transition"
+                                aria-label="Image suivante"
+                            >
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </button>
+                        </div>
                     </template>
                 </div>
             </div>

@@ -90,6 +90,8 @@ Alpine.data('productPage', (product) => ({
     product,
     selected: {},
     mainImage: null,
+    isLightboxOpen: false,
+    lightboxTrigger: null,
     sizeOrder: ['S', 'M', 'L', 'XL'],
     sizeDimensions: {
         S: '10 x 10 cm',
@@ -133,6 +135,41 @@ Alpine.data('productPage', (product) => ({
 
     selectImage(url) {
         this.mainImage = url;
+    },
+
+    openLightbox() {
+        this.lightboxTrigger = document.activeElement;
+        this.isLightboxOpen = true;
+        document.body.classList.add('overflow-hidden');
+        this.$nextTick(() => this.$refs.lightboxClose?.focus());
+    },
+
+    closeLightbox() {
+        if (!this.isLightboxOpen) {
+            return;
+        }
+
+        this.isLightboxOpen = false;
+        document.body.classList.remove('overflow-hidden');
+        this.lightboxTrigger?.focus();
+    },
+
+    showAdjacentImage(step) {
+        const urls = this.product.images.map((image) => image.url);
+
+        if (urls.length < 2) {
+            return;
+        }
+
+        const index = urls.indexOf(this.mainImage);
+
+        if (index === -1) {
+            this.mainImage = urls[0];
+
+            return;
+        }
+
+        this.mainImage = urls[(index + step + urls.length) % urls.length];
     },
 
     get currentVariant() {
