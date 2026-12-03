@@ -68,8 +68,8 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
                 <div>
                     <img
-                        src="{{ Vite::asset('resources/images/atelier-hands.jpg') }}"
-                        alt="Mains façonnant un tableau en bois Fragment dans l'atelier"
+                        src="{{ Vite::asset('resources/images/fragment-assembler.jpeg') }}"
+                        alt="Mains assemblant un Fragment"
                         class="w-full h-auto rounded-lg"
                     >
                 </div>
