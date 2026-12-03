@@ -46,7 +46,7 @@
 
             <div>
                 <img
-                    src="{{ Vite::asset('resources/images/atelier-wood.jpg') }}"
+                    src="{{ Vite::asset('resources/images/atelier_placage.jpg') }}"
                     alt="Essences de bois français utilisées pour les tableaux Fragment"
                     class="w-full aspect-[3/2] object-cover rounded-lg"
                 >
