@@ -46,8 +46,8 @@
 
             <div>
                 <img
-                    src="{{ Vite::asset('resources/images/atelier-wood.jpg') }}"
-                    alt="Essences de bois français utilisées pour les tableaux Fragment"
+                    src="{{ Vite::asset('resources/images/atelier-placage.jpg') }}"
+                    alt="Feuilles de placage bois utilisées pour les Fragments"
                     class="w-full aspect-[3/2] object-cover rounded-lg"
                 >
             </div>
@@ -59,8 +59,8 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
                 <div>
                     <img
-                        src="{{ Vite::asset('resources/images/atelier-hands.jpg') }}"
-                        alt="Mains façonnant un tableau en bois Fragment dans l'atelier"
+                        src="{{ Vite::asset('resources/images/fragment-assembler.jpeg') }}"
+                        alt="Mains assemblant un Fragment"
                         class="w-full h-auto rounded-lg"
                     >
                 </div>
