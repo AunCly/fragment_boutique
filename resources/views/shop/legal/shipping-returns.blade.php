@@ -6,7 +6,7 @@
     <br>
     <span class="italic">et retours.</span>
 @endsection
-@section('updated-at', '29 octobre 2026')
+@section('updated-at', '1 décembre 2026')
 
 @section('legal-content')
     <p>
@@ -16,7 +16,7 @@
     <h3>Préparation de la commande</h3>
     <ul>
         <li><strong>Kits de la collection :</strong> expédiés sous 2 à 3 jours ouvrés.</li>
-        <li><strong>Tableaux sur-mesure :</strong> fabriqués à la commande, expédiés sous 10 à 15 jours ouvrés.</li>
+        <li><strong>Fragments sur-mesure :</strong> fabriqués à la commande, expédiés sous 3 à 10 jours ouvrés.</li>
     </ul>
     <p>
         Vous recevez un e-mail avec le numéro de suivi dès que votre colis quitte l'atelier.
@@ -30,12 +30,12 @@
         <li><strong>Reste de l'Union européenne</strong> — 5 à 10 jours ouvrés : 16,90 €.</li>
     </ul>
     <p>
-        Les frais exacts sont calculés et affichés avant le paiement. Pour une livraison hors de ces zones, écrivez-nous à <a href="mailto:contact@fragment.fr">contact@fragment.fr</a>.
+        Les frais exacts sont calculés et affichés avant le paiement. Pour une livraison hors de ces zones, écrivez-nous à <a href="mailto:contact@fragment-diy.fr">contact@fragment-diy.fr</a>.
     </p>
 
     <h3>À la réception</h3>
     <p>
-        Vérifiez l'état du colis en présence du livreur lorsque c'est possible. Si le carton est abîmé, ou s'il manque une pièce dans votre kit, envoyez-nous des photos dans les <strong>48 heures</strong> à <a href="mailto:contact@fragment.fr">contact@fragment.fr</a>. Nous vous renvoyons gratuitement les pièces manquantes ou endommagées.
+        Vérifiez l'état du colis en présence du livreur lorsque c'est possible. Si le carton est abîmé, ou s'il manque une pièce dans votre kit, envoyez-nous des photos dans les <strong>48 heures</strong> à <a href="mailto:contact@fragment-diy.fr">contact@fragment-diy.fr</a>. Nous vous renvoyons gratuitement les pièces manquantes ou endommagées.
     </p>
 
     <h3>Retours</h3>
@@ -44,7 +44,7 @@
     </p>
     <h4>Comment retourner un article</h4>
     <ul>
-        <li>Écrivez-nous à <a href="mailto:contact@fragment.fr">contact@fragment.fr</a> en indiquant votre numéro de commande.</li>
+        <li>Écrivez-nous à <a href="mailto:contact@fragment-diy.fr">contact@fragment-diy.fr</a> en indiquant votre numéro de commande.</li>
         <li>Renvoyez le kit complet, non assemblé et dans son emballage d'origine, dans les 14 jours suivant votre demande.</li>
         <li>Les frais de retour sont à votre charge. Nous recommandons un envoi suivi.</li>
     </ul>
@@ -54,7 +54,7 @@
     </p>
     <h4>Articles non retournables</h4>
     <p>
-        Les tableaux <strong>sur-mesure</strong>, fabriqués selon vos choix, ne peuvent être ni repris ni échangés, sauf défaut de fabrication. Les kits déjà assemblés, même partiellement, ne sont pas repris non plus.
+        Les Fragments <strong>sur-mesure</strong>, fabriqués selon vos choix, ne peuvent être ni repris ni échangés, sauf défaut de fabrication. Les kits déjà assemblés, même partiellement, ne sont pas repris non plus.
     </p>
 
     <h3>Produit défectueux</h3>
@@ -64,6 +64,6 @@
 
     <h3>Une question ?</h3>
     <p>
-        Notre atelier répond à toutes vos questions du lundi au vendredi à <a href="mailto:contact@fragment.fr">contact@fragment.fr</a>.
+        Notre atelier répond à toutes vos questions du lundi au vendredi à <a href="mailto:contact@fragment-diy.fr">contact@fragment-diy.fr</a>.
     </p>
 @endsection

@@ -13,10 +13,11 @@
         </h2>
 
         <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse potenti, nullam ac tortor vitae purus faucibus ornare suspendisse sed nisi.
+            Les kits de marqueterie Fragment sont fabriqués artisanalement dans notre atelier situé en Charente, à Angoulême.
         </p>
     </section>
 
+<!--
     <section class="max-w-6xl mx-auto px-4 pb-16 md:pb-24 text-center">
         <img
             src="{{ Vite::asset('resources/images/atelier-workshop.jpg') }}"
@@ -24,7 +25,7 @@
             class="w-full h-auto rounded-lg"
         >
     </section>
-
+-->
     <section class="max-w-6xl mx-auto px-4 pb-16 md:pb-24">
         <div class="grid grid-cols-1 md:grid-cols-[40%_60%] gap-12 md:gap-16 items-center">
             <div>
@@ -33,11 +34,13 @@
                 </p>
 
                 <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
-                    Du bois français, choisi pour ses couleurs.
+                    Du bois, avec toutes ses nuances, qui rendent uniques vos créations.
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Nous travaillons principalement avec des essences françaises : chêne clair, hêtre blond, noyer profond, frêne teinté. Chaque essence a sa couleur et son grain propres — c'est ce qui donne du relief à chaque tableau, une fois assemblé.
+                    Les pièces adhésives sont fabriquées à partir de feuilles de placage en bois. Nous privilégions des essences françaises ou européennes comme le chêne, le hêtre, le noyer ou encore le frêne. Chaque essence a sa couleur et chaque feuille sa propre texture — c'est ce qui donne du relief à chaque création, une fois assemblée. Pour proposer plus de couleurs, nous pouvons également utilisé du bois teinté par nos fournisseurs.
+                    <br /><br />                    
+                    Les cadres sont également fabriqués artisanalement dans notre atelier, à partir de bois massif.
                 </p>
             </div>
 
@@ -68,23 +71,20 @@
                     </p>
 
                     <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
-                        Chaque kit est préparé à la main.
+                        Chaque kit est fabriqué artisanalement.
                     </h2>
 
                     <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                        Chaque pièce de bois est découpée au laser, poncée, puis triée par couleur à la main. Nous vérifions chaque kit avant de l'envoyer : le cadre, toutes les pièces, la pince et le plan de montage. Vous recevez tout ce qu'il faut pour assembler votre tableau chez vous.
+                        Le placage de bois est travaillé puis assemblé avec son support adhésif avant d'être découpé au laser, par essence, pour vous proposez des plaquettes de 25 à 100 pièces. 
+                        <br /> 
+                        Le support est également gravé pour chaque modèle : une grille avec des numéros correspondant aux différentes couleurs/essences de bois. 
+                        <br />
+                        En parallèle, nos cadres sont fabriqués sur mesure pour chaque taille de Fragment disponible.
+                        <br />
+                        Le kit est ensuite assemblé sur place et envoyé, avec son plan de montage et sa notice.
                     </p>
 
                     <div class="grid grid-cols-3 gap-6 mt-10">
-                        <div class="border-t border-[#dbd3c6] pt-4">
-                            <p class="font-serif text-2xl text-primary">12+</p>
-                            <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground mt-1">Essences de bois</p>
-                        </div>
-
-                        <div class="border-t border-[#dbd3c6] pt-4">
-                            <p class="font-serif text-2xl text-primary">Découpe</p>
-                            <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground mt-1">Laser à l'atelier</p>
-                        </div>
 
                         <div class="border-t border-[#dbd3c6] pt-4">
                             <p class="font-serif text-2xl text-primary">100%</p>
@@ -99,31 +99,37 @@
     <section class="bg-primary py-16 md:py-24">
         <div class="max-w-3xl mx-auto px-4 text-left">
             <p class="font-sans-soft text-xs uppercase tracking-widest text-background/70">
-                La créatrice
+                Le créateur
             </p>
 
             <h2 class="font-serif font-normal text-3xl md:text-4xl leading-snug text-background mt-4">
-                « Je voulais que chacun puisse fabriquer son propre tableau. »
+                « Je voulais rendre accessible la marqueterie en bois, permettre à chacun de créer avec cette matière »
             </h2>
 
             <div class="mt-6 space-y-4">
                 <p class="font-sans-soft text-background/80 leading-relaxed">
-                    J'ai lancé Fragment en 2023, dans un atelier à quelques kilomètres de Lyon. L'idée est partie d'un constat simple : acheter un tableau, c'est bien. En fabriquer un soi-même, c'est beaucoup plus gratifiant.
+                   Après plusieurs années dans l'univers du jeu vidéo, derrière un bureau, j'ai choisi de me reconvertir dans un métier plus proche de la matière : l'ébénisterie. 
+                   C'est en découvrant le travail du bois que je me suis intéressé à la marqueterie, une technique qui consiste à assembler de fines feuilles de bois pour créer des motifs et des compositions décoratives.
+                    J'ai rapidement eu envie de rendre cette pratique plus accessible. La marqueterie demande généralement du savoir-faire, des outils et un espace de travail adapté. 
+                    Je souhaitais aussi proposer une autre approche des loisirs créatifs, en privilégiant une matière naturelle et durable plutôt que les matériaux plastiques souvent utilisés.
+                    <br /><br />
+                    C'est ainsi qu'est né Fragment, en 2026.
                 </p>
                 <p class="font-sans-soft text-background/80 leading-relaxed">
-                    Fragment vous permet de créer un vrai objet décoratif en bois, sans avoir besoin de savoir-faire ni d'atelier. Vous choisissez un motif, on prépare tout, vous assemblez chez vous. Le résultat est à vous.
+                   Le principe est simple : vous choisissez un motif, je prépare tout le nécessaire et vous assemblez les fragments de bois chez vous, un à un. Pas besoin d'expérience, d'outils spécifiques ou d'atelier.
+                    Au fil de l'assemblage, les nuances et les textures du bois donnent vie à une composition unique. Vous obtenez un véritable objet décoratif en bois, que vous aurez plaisir à assembler et à exposer.
                 </p>
             </div>
 
             <p class="font-sans-soft text-background/70 italic mt-6">
-                — Camille, fondatrice de Fragment
+                — Mathieu, fondateur de Fragment
             </p>
         </div>
     </section>
 
     <section class="max-w-2xl mx-auto px-4 py-16 md:py-24 text-center">
         <h2 class="font-serif font-normal text-5xl leading-none text-foreground">
-            Choisissez votre tableau.
+            Choisissez votre Fragment.
         </h2>
 
         <div class="flex items-center justify-center gap-8 mt-8">

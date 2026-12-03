@@ -2,7 +2,7 @@
 
 @section('eyebrow', 'Mentions légales')
 @section('heading', 'Mentions légales')
-@section('updated-at', '29 octobre 2026')
+@section('updated-at', '1 décembre 2026')
 
 @section('legal-content')
     <p>
@@ -11,15 +11,13 @@
 
     <h3>Éditeur du site</h3>
     <p>
-        <strong>[Raison sociale]</strong>, [forme juridique] au capital de [montant] €<br>
-        Siège social : [adresse complète]<br>
-        RCS [ville] n° [numéro] — SIRET : [numéro]<br>
-        N° de TVA intracommunautaire : [numéro]<br>
-        Téléphone : [numéro]<br>
-        E-mail : <a href="mailto:contact@fragment.fr">contact@fragment.fr</a>
+        <strong>Atelier MC</strong>, Entreprise Individuelle (EI)
+        Siège social : 17 rue de la roseraie 16000 Angoulême<br>
+        RNE SIREN : 130 685 779 — SIRET : 13068577900014<br>
+        E-mail : <a href="mailto:contact@fragment-diy.fr">contact@fragment-diy.fr</a>
     </p>
     <p>
-        Directeur de la publication : [Prénom Nom], en qualité de [fonction].
+        Directeur de la publication : Mathieu Cibat, en qualité de dirigeant.
     </p>
 
     <h3>Hébergement</h3>
@@ -34,7 +32,7 @@
 
     <h3>Propriété intellectuelle</h3>
     <p>
-        L'ensemble des éléments présents sur le site (textes, photographies, illustrations, motifs des tableaux, logos, vidéos, mise en page) est la propriété exclusive de [Raison sociale] ou fait l'objet d'une autorisation d'utilisation. Toute reproduction, représentation, modification ou exploitation, totale ou partielle, sans autorisation écrite préalable est interdite et constitue une contrefaçon sanctionnée par les articles L.335-2 et suivants du Code de la propriété intellectuelle.
+        L'ensemble des éléments présents sur le site (textes, photographies, illustrations, motifs des tableaux, logos, vidéos, mise en page) est la propriété exclusive d'Atelier MC ou fait l'objet d'une autorisation d'utilisation. Toute reproduction, représentation, modification ou exploitation, totale ou partielle, sans autorisation écrite préalable est interdite et constitue une contrefaçon sanctionnée par les articles L.335-2 et suivants du Code de la propriété intellectuelle.
     </p>
     <p>
         Les photographies de la galerie représentant des tableaux installés chez nos clients sont publiées avec leur accord.
@@ -42,10 +40,10 @@
 
     <h3>Données personnelles</h3>
     <p>
-        Les données personnelles collectées sur le site (création de compte, commande, contact) sont traitées par [Raison sociale] pour la gestion des commandes, de la relation client et, avec votre accord, l'envoi d'informations commerciales. Elles ne sont jamais revendues.
+        Les données personnelles collectées sur le site (création de compte, commande, contact) sont traitées par Atelier MC pour la gestion des commandes, de la relation client et, avec votre accord, l'envoi d'informations commerciales. Elles ne sont jamais revendues.
     </p>
     <p>
-        Conformément au Règlement général sur la protection des données (RGPD) et à la loi « Informatique et Libertés », vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition sur vos données. Vous pouvez exercer ces droits en écrivant à <a href="mailto:contact@fragment.fr">contact@fragment.fr</a>. Vous pouvez également introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).
+        Conformément au Règlement général sur la protection des données (RGPD) et à la loi « Informatique et Libertés », vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition sur vos données. Vous pouvez exercer ces droits en écrivant à <a href="mailto:contact@fragment-diy.fr">contact@fragment-diy.fr</a>. Vous pouvez également introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).
     </p>
 
     <h3>Cookies</h3>
@@ -55,7 +53,7 @@
 
     <h3>Responsabilité</h3>
     <p>
-        [Raison sociale] s'efforce de fournir des informations aussi précises que possible. Les photographies des produits sont non contractuelles : le bois étant un matériau naturel, les veinages et les teintes peuvent légèrement varier d'un kit à l'autre.
+        Atelier MC s'efforce de fournir des informations aussi précises que possible. Les photographies des produits sont non contractuelles : le bois étant un matériau naturel, les veinages et les teintes peuvent légèrement varier d'un kit à l'autre.
     </p>
 
     <h3>Droit applicable</h3>

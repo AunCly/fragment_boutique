@@ -60,19 +60,19 @@
             <div class="grid grid-cols-1 md:grid-cols-[50%_50%] gap-12">
                 <div>
                     <h2 class="font-serif font-normal text-3xl leading-snug text-foreground">
-                        Fragment est un atelier français
+                        Fragment, 
                         <br>
-                        qui fabrique des tableaux en bois à assembler soi-même.
+                        le kit de marqueterie en bois à assembler soi-même.
                     </h2>
 
                     <p class="font-sans-soft text-sm text-foreground/80 mt-6 leading-relaxed">
-                        Vous choisissez un motif, vous recevez toutes les pièces, vous l'assemblez chez vous. Chaque kit est dessiné, découpé et préparé dans notre atelier.
+                        Choisissez un modèle, recevez toutes les pièces, assemblez-le chez vous. Chaque kit est fabriqué dans notre atelier.
                     </p>
                 </div>
 
                 <div class="grid grid-cols-2 gap-8">
                     <div>
-                        <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">Boutique</p>
+                        <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">Frangment</p>
                         <ul class="mt-4 space-y-1.5">
                             <li><a href="{{ route('shop.products') }}" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Collection</a></li>
                             <li><a href="{{ route('shop.how-it-works') }}" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Comment ça marche</a></li>
@@ -82,12 +82,12 @@
                     </div>
 
                     <div>
-                        <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">Maison</p>
+                        <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">Informations</p>
                         <ul class="mt-4 space-y-1.5">
                             <li><a href="{{ route('shop.contact') }}" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Contact</a></li>
                             <li><a href="{{ route('shop.shipping-returns') }}" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Livraison</a></li>
                             <li><a href="{{ route('shop.shipping-returns') }}" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Retours</a></li>
-                            <li><a href="#" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Instagram</a></li>
+                            <!--<li><a href="#" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Instagram</a></li>-->
                         </ul>
                     </div>
                 </div>

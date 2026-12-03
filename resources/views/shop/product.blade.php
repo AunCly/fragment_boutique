@@ -161,13 +161,6 @@
                     <span x-text="currentVariant.availableForSale ? 'Ajouter au panier — ' + currentPriceFormatted : 'Rupture de stock'"></span>
                 </button>
 
-                <p class="flex items-center justify-center gap-2 mt-4 font-sans-soft text-xs uppercase tracking-wide text-muted-foreground">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .962 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.582a.5.5 0 0 1 0 .962L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.962 0z"/>
-                    </svg>
-                    Aucun outil requis · Plan de montage inclus
-                </p>
-
                 @if ($product['kitContents'])
                     <div class="border-t border-border mt-8"></div>
 
@@ -188,7 +181,7 @@
                     </div>
                 @endif
 
-                @if ($product['woods'])
+                 @if ($product['woods'])
                     <div class="border-t border-border mt-8"></div>
 
                     <div class="mt-8">
@@ -226,6 +219,7 @@
                         </div>
                     </div>
                 @endif
+                
             </div>
         </div>
     </section>
