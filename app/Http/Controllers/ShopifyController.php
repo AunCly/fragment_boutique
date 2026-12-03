@@ -8,10 +8,18 @@ use App\Services\ShopifyAdminService;
 use App\Services\ShopifyStorefrontService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Str;
 use Illuminate\View\View;
 
 class ShopifyController extends Controller
 {
+    /**
+     * Slugs of the Shopify tag names shown under each product of the collection.
+     *
+     * @var array<int, string>
+     */
+    private const DISPLAYED_TAGS = ['categorie', 'collection-du-kit'];
+
     public function __construct(
         private ShopifyStorefrontService $storefront,
         private ShopifyAdminService $admin,
@@ -34,6 +42,10 @@ class ShopifyController extends Controller
             ->map(fn (array $product) => [
                 ...$product,
                 'priceFormatted' => number_format((float) $product['price'], 0, ',', ' ').' €',
+                'displayTags' => collect($product['tags'])
+                    ->filter(fn (string $value, string $name) => in_array(Str::slug($name), self::DISPLAYED_TAGS, true))
+                    ->values()
+                    ->all(),
             ])
             ->values()
             ->all();

@@ -59,7 +59,7 @@
                     <div class="flex items-start justify-between mt-4">
                         <div>
                             <p class="font-serif text-foreground" x-text="product.title"></p>
-                            <p class="font-sans-soft uppercase text-xs text-muted-foreground mt-1" x-text="Object.values(product.tags).join(' · ')"></p>
+                            <p class="font-sans-soft uppercase text-xs text-muted-foreground mt-1" x-text="product.displayTags.join(' · ')"></p>
                         </div>
                         <p class="font-sans-soft text-sm text-foreground/80" x-text="product.priceFormatted"></p>
                     </div>
