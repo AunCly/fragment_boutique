@@ -51,7 +51,7 @@
 
             <div class="border-t border-[#dbd3c6] pt-8">
                 <span class="font-serif text-4xl text-primary">03</span>
-                <h3 class="font-serif text-2xl text-foreground mt-4">Assemblez-le votre rythme</h3>
+                <h3 class="font-serif text-2xl text-foreground mt-4">Assemblez-le à votre rythme</h3>
                 <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Décollez puis placez chaque pièce de bois adhésive sur la grille en suivant la numérotation. Directement à la main ou avec une pince selon votre préférence. Comptez une à plusieurs soirées selon le modèle choisi. Aucun outil, aucune compétence, aucune colle apparente.</p>
             </div>
 
