@@ -114,7 +114,7 @@
         <div class="grid grid-cols-1 md:grid-cols-[60%_40%] gap-12 md:gap-16 md:items-stretch">
             <div>
                 <img
-                    src="{{ Vite::asset('resources/images/before-after.jpg') }}"
+                    src="{{ Vite::asset('resources/images/personnalisation.jpeg') }}"
                     alt="Avant / après : une photo transformée en tableau en bois Fragment"
                     class="w-full h-full object-cover rounded-lg"
                 >
