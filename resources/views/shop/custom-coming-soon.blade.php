@@ -23,7 +23,7 @@
         <div class="grid grid-cols-1 md:grid-cols-[60%_40%] gap-12 md:gap-16 md:items-stretch">
             <div>
                 <img
-                    src="{{ Vite::asset('resources/images/before-after.jpg') }}"
+                    src="{{ Vite::asset('resources/images/personnalisation.jpeg') }}"
                     alt="Avant / après : une photo transformée en tableau en bois Fragment"
                     class="w-full h-full object-cover rounded-lg"
                 >
@@ -39,7 +39,7 @@
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Au lieu de choisir un motif de la collection, vous partez de l'image de votre choix. L'outil créateur la transforme en grille, associe une essence à chaque couleur et vous permet de faire des modifications manuelles. Vous obtenez un aperçu de votre Fragment avant de commander.
+                    Au lieu de choisir un motif de la collection, vous partez de l'image de votre choix. L'outil créateur la transforme en grille, associe une essence de bois à chaque couleur et vous permet de faire des modifications manuelles. Vous obtenez un aperçu de votre Fragment avant de commander.
                 </p>
 
                 <p class="font-sans-soft text-foreground/80 mt-4 leading-relaxed">
