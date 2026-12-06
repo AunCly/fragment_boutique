@@ -24,7 +24,7 @@
                 </h1>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Choisissez un modèle dans notre collection. Vous recevez un kit complet à assembler chez vous. Le résultat : un objet décoratif en bois, fabriqué de vos mains, à afficher chez vous.
+                    Choisissez un modèle dans notre collection. Vous recevez un kit complet à assembler. Le résultat : un objet décoratif en bois, fabriqué de vos mains, à afficher chez vous.
                 </p>
 
                 <a
