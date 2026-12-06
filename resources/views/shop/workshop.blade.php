@@ -34,11 +34,11 @@
                 </p>
 
                 <h2 class="font-serif font-normal text-4xl leading-none text-foreground mt-4">
-                    Du bois, avec toutes ses nuances, qui rendent uniques vos créations.
+                    Du bois, avec toutes ses nuances, qui rend unique chaque création.
                 </h2>
 
                 <p class="font-sans-soft text-foreground/80 mt-6 leading-relaxed">
-                    Les pièces adhésives sont fabriquées à partir de feuilles de placage en bois. Nous privilégions des essences françaises ou européennes comme le chêne, le hêtre, le noyer ou encore le frêne. Chaque essence a sa couleur et chaque feuille sa propre texture — c'est ce qui donne du relief à chaque création, une fois assemblée. Pour proposer plus de couleurs, nous pouvons également utilisé du bois teinté par nos fournisseurs.
+                    Les pièces adhésives sont fabriquées à partir de feuilles de placage en bois. Nous privilégions des essences françaises ou européennes comme le chêne, le hêtre, le noyer ou encore le frêne. Chaque essence a sa couleur et chaque feuille sa propre texture — c'est ce qui donne du relief à chaque création, une fois assemblée. Pour proposer plus de couleurs, nous pouvons également utiliser du bois teinté par nos fournisseurs.
                     <br /><br />                    
                     Les cadres sont également fabriqués artisanalement dans notre atelier, à partir de bois massif.
                 </p>
