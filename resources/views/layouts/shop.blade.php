@@ -8,7 +8,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     {{ Vite::fonts() }}
     @stack('head')
-    <link rel="icon" type="image/png" href="resources/images/fragment_logo.png">
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
 </head>
 <body class="antialiased bg-background text-foreground" x-data="shop()">
 
