@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Fragment Boutique</title>
+    <title>Fragment</title>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     {{ Vite::fonts() }}
@@ -72,7 +72,7 @@
 
                 <div class="grid grid-cols-2 gap-8">
                     <div>
-                        <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">Frangment</p>
+                        <p class="font-sans-soft text-xs uppercase tracking-widest text-muted-foreground">Fragment</p>
                         <ul class="mt-4 space-y-1.5">
                             <li><a href="{{ route('shop.products') }}" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Collection</a></li>
                             <li><a href="{{ route('shop.how-it-works') }}" class="font-sans-soft text-sm text-foreground/80 hover:text-foreground transition">Comment ça marche</a></li>
