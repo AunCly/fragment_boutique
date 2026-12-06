@@ -58,7 +58,7 @@
             <div class="border-t border-[#dbd3c6] pt-8">
                 <span class="font-serif text-4xl text-primary">04</span>
                 <h3 class="font-serif text-2xl text-foreground mt-4">Exposez-le</h3>
-                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Votre Fragment est finalisé. Placez le dans son cadre et accrochez le. Vous l'avez fabriqué de vos mains — il devient un objet décoratif unique.</p>
+                <p class="font-sans-soft text-foreground/80 text-sm mt-2 leading-relaxed">Votre Fragment est finalisé. Placez-le dans son cadre et accrochez-le. Vous l'avez fabriqué de vos mains, il devient un objet décoratif unique.</p>
             </div>
         </div>
     </section>
